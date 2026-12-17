@@ -6,7 +6,7 @@ body.day article{position:relative;background:#fff9f0e8;border:1px solid #b98a7b
 </style></head><body class="day"><canvas id="garden" aria-label="Animated tulip garden. Tap to plant a flower."></canvas><main><article id="note"><small>A little garden, just for you</small><h1 id="title">Flowers for you.</h1><p id="message">A little reminder that you make the world a more beautiful place.</p></article></main><nav><button id="plant">Plant a tulip</button><button id="theme">Moonlight</button><button id="replay">Replay</button></nav><div id="hint">TAP ANYWHERE TO GROW A TULIP</div><script>
 // Edit these two lines to personalize the gift.
 const GIFT_TITLE = 'Flowers for you.';
-const GIFT_MESSAGE = 'A little reminder that you make the world a more beautiful place.';
+const GIFT_MESSAGE = '';
 document.querySelector('#title').textContent=GIFT_TITLE;document.querySelector('#message').textContent=GIFT_MESSAGE;
 const cv=document.querySelector('canvas'),c=cv.getContext('2d'),note=document.querySelector('#note');let W,H,D,flowers=[],petals=[],start=performance.now(),day=true,paused=false,last=0;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const R=(a,b)=>a+Math.random()*(b-a),clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-clamp(x),3);const colors=[['#ffe2e5','#dc8b9c','#a94f69'],['#fff1dd','#e4a08b','#b26a64'],['#f5dce8','#c99ab7','#916780'],['#fff5d9','#e9c590','#b49160'],['#ffd2c8','#d98b87','#aa5c60'],['#fffaf0','#e8c8cc','#b88d98']];
 function resize(){W=innerWidth;H=innerHeight;D=Math.min(devicePixelRatio||1,2);cv.width=W*D;cv.height=H*D;c.setTransform(D,0,0,D,0,0)}
